@@ -1,0 +1,37 @@
+/* ADD TODO CONTAINER */
+.add-todo-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 30px;
+  justify-content: center;
+  width: 100%;
+}
+
+/* TEXT INPUT */
+.text_input {
+  flex: 1;
+  max-width: 400px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #111;
+  color: #ddd;
+  font-size: 16px;
+}
+
+/* ADD BUTTON */
+.add_button {
+  padding: 12px 20px;
+  background: #3a3aff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.add_button:hover {
+  background: #6464ff;
+  transform: scale(1.03);
+}

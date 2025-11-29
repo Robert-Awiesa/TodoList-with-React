@@ -1,0 +1,45 @@
+/* FLOATING ADD TODO BUTTON WITH SMOOTH PULSE */
+.floating_add_todo {
+  width: 60px;
+  height: 60px;
+  background: #3a3aff;
+  color: #fff;
+  position: fixed;
+  bottom: 35px;
+  right: 35px;
+  border-radius: 50%;
+  border: none;
+  font-size: 36px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(58, 58, 255, 0.6);
+  transition: all 0.25s ease;
+  z-index: 1000;
+
+  /* Smooth pulse animation */
+  animation: smoothPulse 2.5s infinite ease-in-out;
+}
+
+.floating_add_todo:hover {
+  background: #6464ff;
+  transform: scale(1.2); /* Slight extra zoom on hover */
+  box-shadow: 0 10px 25px rgba(58, 58, 255, 0.7);
+}
+
+/* Keyframes for smooth pulse effect */
+@keyframes smoothPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 6px 15px rgba(58, 58, 255, 0.6);
+  }
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(58, 58, 255, 0.7);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 6px 15px rgba(58, 58, 255, 0.6);
+  }
+}
